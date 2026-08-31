@@ -10,6 +10,7 @@ function App() {
   return (
     <>
       <h1>Welcome to React</h1>
+      <h2>Thank you</h2>
       <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, repudiandae maxime quos ullam possimus quaerat consequuntur odit aperiam! Cum unde deleniti numquam dolore, animi quam labore. Consectetur cumque ex velit!</p>
       <Home />
       <About />
