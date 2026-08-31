@@ -1,0 +1,20 @@
+// to check node version commands used
+--> node -v
+--> npm -v
+
+
+// to navegate to inner files
+cd file name
+npm run dev - to execute project
+
+
+// creating new project
+-->  npm create vite@latest filename(first-app)
+     react
+     
+-->  cd first-app
+-->  npm run dev
+
+
+// for creating default or own component
+--> rfc splace(_)
